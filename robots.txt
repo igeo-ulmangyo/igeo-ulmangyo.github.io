@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://igeo-ulmangyo.github.io/ulmangyo/sitemap.xml
